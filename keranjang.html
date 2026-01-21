@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Keranjang Belanja - IndoStore</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar">
+            <div class="logo">Indo<span>Store</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" active>Home</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="profil.html" class="active">Profil</a></li>
+                <li><a href="keranjang.html"><i class="fas fa-shopping-cart"></i> <span class="badge">3</span></a></li>
+                <li><a href="login.html"><i class="fas fa-user"></i></a></li>
+            </ul>
+            </nav>
+        </nav>
+
+        <section class="container cart-page">
+            <h2 class="section-title">Keranjang Saya</h2>
+
+            <div class="cart-container">
+                <div class="cart-items">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Produk</th>
+                                <th>Jumlah</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="cart-info">
+                                        <img src="Sepatu Sneakers Pro.jpg" alt="Sepatu">
+                                        <div>
+                                            <p>Sepatu Sneakers Pro</p>
+                                            <small>Harga: Rp 450.000</small>
+                                            <br>
+                                            <a href="#" class="remove-link">Hapus</a>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><input type="number" value="1" min="1"></td>
+                                <td>Rp 450.000</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="cart-info">
+                                        <img src="Jam Tangan Analog.jpg" alt="Jam">
+                                        <div>
+                                            <p>Jam Tangan Analog</p>
+                                            <small>Harga: Rp 850.000</small>
+                                            <br>
+                                            <a href="#" class="remove-link">Hapus</a>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><input type="number" value="1" min="1"></td>
+                                <td>Rp 850.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Ringkasan Belanja</h3>
+                    <div class="summary-item">
+                        <span>Total Harga</span>
+                        <span>Rp 1.300.000</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Ongkos Kirim</span>
+                        <span>Gratis</span>
+                    </div>
+                    <hr>
+                    <div class="summary-item total">
+                        <span>Total Bayar</span>
+                        <span>Rp 1.300.000</span>
+                    </div>
+                    <button class="btn-checkout">Checkout Sekarang</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-bottom">
+                <p>&copy; 2026 IndoStore. All Rights Reserved.</p>
+            </div>
+        </footer>
+<script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+    </body>
+
+</html>

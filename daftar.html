@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Daftar Akun Baru - IndoStore</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar">
+            <div class="logo">Indo<span>Store</span></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="keranjang.html"><i class="fas fa-shopping-cart"></i> <span class="badge">3</span></a></li>
+                <li><a href="login.html" class="active"><i class="fas fa-user"></i></a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-container">
+            <div class="auth-box">
+                <h2>Buat Akun Baru</h2>
+                <p>Lengkapi data diri Anda untuk mulai berbelanja</p>
+
+                <form>
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Nama Lengkap" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Alamat Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-key"></i>
+                        <input type="password" placeholder="Konfirmasi Password" required>
+                    </div>
+
+                    <button type="submit" class="btn-login">Daftar Sekarang</button>
+
+                    <div class="auth-links" style="justify-content: center; margin-top: 15px;">
+                        <span>Sudah punya akun? <a href="login.html" style="color: #ff4757; font-weight: bold;">Login
+                                disini</a></span>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-bottom">
+                <p>&copy; 2026 IndoStore. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script>
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+        </script>
+    </body>
+
+</html>

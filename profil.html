@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pengelola - IndoStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Indo<span>Store</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html" active>Home</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="profil.html" class="active">Profil</a></li>
+            <li><a href="keranjang.html"><i class="fas fa-shopping-cart"></i> <span class="badge">3</span></a></li>
+            <li><a href="login.html"><i class="fas fa-user"></i></a></li>
+        </ul>
+        </nav>
+    </nav>
+
+    <section class="container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <img src="https://via.placeholder.com/150" alt="Foto Pengelola" class="profile-img">
+                <h2>Tim Admin IndoStore</h2>
+                <p class="role">E-commerce Specialist & Founder</p>
+            </div>
+            
+            <div class="profile-body">
+                <h3>Tentang Kami</h3>
+                <p>Halo! Kami adalah tim di balik <strong>IndoStore</strong>. Website ini didirikan pada tahun 2026 dengan visi untuk menyediakan produk gaya hidup modern yang berkualitas namun tetap terjangkau bagi masyarakat Indonesia.</p>
+                
+                <div class="contact-info">
+                    <h3>Hubungi Pengelola</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> admin@indostore.com</li>
+                        <li><i class="fas fa-phone"></i> +62 812-3456-7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Gunungsitoli, Indonesia</li>
+                    </ul>
+                </div>
+                
+                <div class="social-media">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 IndoStore. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+</body>
+</html>
